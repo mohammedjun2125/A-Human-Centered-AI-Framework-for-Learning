@@ -25,7 +25,7 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2 font-bold text-lg">
           <BookHeart className="h-6 w-6 text-primary" />
-          <span className="font-headline">Framework Showcase</span>
+          <span className="font-headline text-base sm:text-lg">A Human-Centered AI Framework for Learning</span>
         </Link>
 
         {/* Desktop Navigation */}

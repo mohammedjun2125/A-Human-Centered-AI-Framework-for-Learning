@@ -3,7 +3,7 @@ import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 export const metadata: Metadata = {
-  title: 'Human-Centered Learning Framework — Showcase',
+  title: 'A Human-Centered AI Framework for Learning',
   description:
     'A professional, responsive, single-page static website that showcases the project concept, architecture, and results.',
 };
